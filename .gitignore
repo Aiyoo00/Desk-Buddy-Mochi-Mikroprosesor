@@ -1,0 +1,25 @@
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Privasi dataset suara (rekam mandiri via Python/record_dataset.py)
+Python/dataset/*
+!Python/dataset/README.md
+*.wav
+
+# STM32CubeIDE workspace metadata & build outputs
+.metadata/
+DeskBuddy_Mochi/Debug/
+DeskBuddy_Mochi/Release/
+
+# Dokumen laporan / presentasi / file kunci Office
+*.docx
+*.pptx
+*.pdf
+~$*
+
+# OS
+.DS_Store
+Thumbs.db
